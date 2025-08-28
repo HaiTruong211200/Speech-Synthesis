@@ -1,0 +1,1 @@
+python3 synthesize.py --text "khi ánh nắng đầu tiên len qua những tán lá, cả cánh đồng lúa xanh mướt bừng tỉnh sau giấc ngủ dài." --restore_step 8000 --mode single --duration_control 1.1 -p config/vispeech/preprocess.yaml -m config/vispeech/model.yaml -t config/vispeech/train.yaml
